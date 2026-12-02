@@ -770,7 +770,8 @@ let ru_2010_gr = [
 	{
 		pack : RU_2010_GR_PACK_1,
 		group : 'Burito',
-		song : "Она (2017)"
+		song : "Она (2017)",
+		ignore : true
 	},
 	{
 		pack : RU_2010_GR_PACK_1,
@@ -1076,6 +1077,11 @@ let ru_2010_gr = [
 		pack : RU_2010_GR_PACK_1,
 		group : 'Каспийский Груз',
 		song : "Доедешь — пиши (2014)"
+	},
+	{
+		pack : RU_2010_GR_PACK_1,
+		group : 'Burito',
+		song : "Мегахит (2016)"
 	}
 ];
 
