@@ -1082,6 +1082,11 @@ let ru_2010_gr = [
 		pack : RU_2010_GR_PACK_1,
 		group : 'Burito',
 		song : "Мегахит (2016)"
+	},
+	{
+		pack : RU_2010_GR_PACK_3,
+		group : 'Рождество',
+		song : "Так хочется жить (2010)"
 	}
 ];
 
